@@ -1,1 +1,2 @@
-# bai-kiem-tra-so2
+# Phạm Chí Dũng
+MSV: 24810310433
