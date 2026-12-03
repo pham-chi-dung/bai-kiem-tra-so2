@@ -1,9 +1,0 @@
-HƯỚNG DẪN CHẠY - Bai3_MdiSieuThi
-Yêu cầu: Windows + .NET 8 SDK (hoặc Visual Studio 2022 bản 17.8 trở lên có workload ".NET desktop development").
-
-Cách 1 - Visual Studio: giải nén -> mở file Bai3_MdiSieuThi.csproj -> nhấn F5.
-Cách 2 - Dòng lệnh: mở Terminal tại thư mục vừa giải nén -> gõ: dotnet run
-
-Toàn bộ giao diện được dựng bằng code (không dùng Designer) nên không cần thêm file nào khác.
-Tài khoản đăng nhập demo: admin / 123
-File mẫu để thử Import CSV (trong form Quản lý Sản phẩm): sample_products.csv
